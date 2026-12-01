@@ -100,7 +100,7 @@ CprE 1850 Project Summary (Introduction to Computer Engineering)
 
 ---
 
-## CprE 288 Project Symmary
+## CprE 288 Project Summary
 
 ---
 
