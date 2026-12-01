@@ -8,12 +8,22 @@ Email:
 
 Phone: +1 (319) 640 - 1341
 
+---
+
+## Career Objectives
+
+---
+
 Career Objective:
   I enjoy seeing my work translate to something physical. 
   I hate spending an entire semester only coding and having nothing physically tangible to show for it. 
   This is why I my goal is pursue something like a Controls Engineer, or Process Automation Engineer.
-[Space]
-[Space]
+
+---
+
+## Senior Design Project Summary
+
+---
 
 Senior Design Project Summary:
   Description:
@@ -40,8 +50,11 @@ Senior Design Project Summary:
   Big Picture Contribution:
     Research into one of the several pathways being explored for writing the punch cards.
 
+---
 
+## CprE 381 Project Summary 
 
+---
 
 CprE 381 Project Summary (Computer Architecture)
   Description:
@@ -61,7 +74,11 @@ CprE 381 Project Summary (Computer Architecture)
   - RISC-V RV32
   - VS Code
 
+---
 
+## CprE 1850 Project Summary
+
+---
 
 CprE 1850 Project Summary (Introduction to Computer Engineering)
   Description:
@@ -81,7 +98,11 @@ CprE 1850 Project Summary (Introduction to Computer Engineering)
   Resources Used:
   - Dual Shock Controller
 
+---
 
+## CprE 288 Project Symmary
+
+---
 
 CprE 288 Project Summary (Embedded Systems)
   Description:
