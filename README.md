@@ -12,9 +12,9 @@ Career Objective:
   I enjoy seeing my work translate to something physical. 
   I hate spending an entire semester only coding and having nothing physically tangible to show for it. 
   This is why I my goal is pursue something like a Controls Engineer, or Process Automation Engineer.
-
-
-
+.
+.
+.
 Senior Design Project Summary:
   Description:
     Creating a binary Reader and Writer for punch cards for a recreation of the ABC using modern technology.
